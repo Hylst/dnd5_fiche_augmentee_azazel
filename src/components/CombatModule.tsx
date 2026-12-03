@@ -195,7 +195,7 @@ export function CombatModule() {
               >
                 <input name="tgtName" placeholder="Nom cible..." className="flex-1 bg-parchemin border border-or/30 rounded px-2 py-1 text-xs text-encre" required maxLength={20} />
                 <input name="tgtAc" placeholder="CA" className="w-12 bg-parchemin border border-or/30 rounded px-2 py-1 text-xs text-encre text-center font-numbers" maxLength={4} />
-                <button type="submit" className="bg-or/20 text-or px-2 rounded hover:bg-or/30"><Plus className="w-4 h-4" /></button>
+                <button type="submit" aria-label="Ajouter une cible" className="bg-or/20 text-or px-2 rounded hover:bg-or/30"><Plus className="w-4 h-4" /></button>
               </form>
             </div>
 
@@ -234,7 +234,7 @@ export function CombatModule() {
               >
                 <input name="buffName" placeholder="Effet (ex: Bénédiction)" className="flex-1 bg-parchemin border border-or/30 rounded px-2 py-1 text-xs text-encre" required maxLength={25} />
                 <input name="buffDuration" type="number" min="1" placeholder="Tours" defaultValue="1" className="w-14 bg-parchemin border border-or/30 rounded px-2 py-1 text-xs text-encre text-center font-numbers" required />
-                <button type="submit" className="bg-or/20 text-or px-2 rounded hover:bg-or/30"><Plus className="w-4 h-4" /></button>
+                <button type="submit" aria-label="Ajouter un effet" className="bg-or/20 text-or px-2 rounded hover:bg-or/30"><Plus className="w-4 h-4" /></button>
               </form>
             </div>
           </div>

@@ -168,6 +168,8 @@ export function IdentityHeader() {
                     className="w-16 bg-parchemin border border-or/30 rounded px-1 py-0.5 text-encre focus:outline-none focus:border-or text-xs"
                   />
                   <button 
+                    type="button"
+                    aria-label="Ajouter l'expérience"
                     onClick={handleAddXp}
                     className="p-0.5 bg-or/10 hover:bg-or/20 text-or-vif rounded border border-or/30 transition-colors"
                   >

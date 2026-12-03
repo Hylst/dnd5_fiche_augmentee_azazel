@@ -177,6 +177,8 @@ export function DiceRoller() {
 
       {/* Toggle Button */}
       <button
+        type="button"
+        aria-label={isOpen ? "Fermer le lanceur de dés" : "Ouvrir le lanceur de dés"}
         onClick={() => setIsOpen(!isOpen)}
         className={cn(
           "w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-all duration-300 border-2",

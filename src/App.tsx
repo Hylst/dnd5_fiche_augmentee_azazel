@@ -169,7 +169,7 @@ export default function App() {
               Fiches D&D&nbsp;5e Augmentées
             </h1>
           </div>
-          <button className="md:hidden shrink-0" onClick={() => setIsSidebarOpen(false)}>
+          <button type="button" aria-label="Fermer le menu" className="md:hidden shrink-0" onClick={() => setIsSidebarOpen(false)}>
             <Menu className="w-6 h-6 text-encre" />
           </button>
         </div>
@@ -190,6 +190,8 @@ export default function App() {
               ))}
             </select>
             <button
+              type="button"
+              aria-label="Nouveau personnage"
               onClick={handleCreateCharacter}
               title="Nouveau personnage"
               className="p-1.5 rounded border border-or/30 text-or-vif hover:bg-or/10 transition-colors"
@@ -197,6 +199,8 @@ export default function App() {
               <Plus className="w-4 h-4" />
             </button>
             <button
+              type="button"
+              aria-label="Supprimer ce personnage"
               onClick={handleDeleteCharacter}
               title="Supprimer ce personnage"
               className="p-1.5 rounded border border-or/30 text-rouge-sang hover:bg-rouge-sang/10 transition-colors"
@@ -236,6 +240,8 @@ export default function App() {
           <span className="truncate max-w-[60%]">{identity.name}{identity.class ? ` - ${identity.class}` : ''}</span>
           <div className="flex items-center gap-1">
             <button 
+              type="button"
+              aria-label="Changer le thème"
               onClick={toggleTheme}
               className="p-1 rounded-full hover:bg-pourpre-infernal/10 hover:text-pourpre-infernal transition-colors"
               title="Changer le thème"
@@ -243,6 +249,8 @@ export default function App() {
               {theme === 'dark' ? <Sun className="w-5 h-5 text-or-vif" /> : <Moon className="w-5 h-5" />}
             </button>
             <button 
+              type="button"
+              aria-label="À propos de l'application"
               onClick={() => setIsInfoModalOpen(true)}
               className="p-1 rounded-full hover:bg-pourpre-infernal/10 hover:text-pourpre-infernal transition-colors"
               title="À propos de l'application"
@@ -257,7 +265,7 @@ export default function App() {
       <main className="flex-1 flex flex-col h-screen overflow-hidden relative">
         {/* Mobile Header */}
         <header className="md:hidden flex items-center justify-between p-4 border-b-2 border-or/30 bg-parchemin-fonce/50">
-          <button onClick={() => setIsSidebarOpen(true)}>
+          <button type="button" aria-label="Ouvrir le menu" onClick={() => setIsSidebarOpen(true)}>
             <Menu className="w-6 h-6 text-encre" />
           </button>
           <span className="font-title-main text-xl text-pourpre-infernal">{identity.name}</span>

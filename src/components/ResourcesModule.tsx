@@ -40,6 +40,8 @@ export function ResourcesModule() {
               {Array.from({ length: resource.max }).map((_, i) => (
                 <button
                   key={i}
+                  type="button"
+                  aria-label={`Régler ${resource.name} à ${i + 1} sur ${resource.max}`}
                   onClick={() => {
                     const newCurrent = i < resource.current ? i : i + 1;
                     useResource(resource.id, resource.current - newCurrent);
