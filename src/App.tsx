@@ -28,7 +28,12 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<Tab>('overview');
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isInfoModalOpen, setIsInfoModalOpen] = useState(false);
-  const [characterId, setCharacterId] = useState(() => localStorage.getItem('dnd5_current_character') || 'char_azazel_01');
+  const [characterId, setCharacterId] = useState(() => {
+    const stored = localStorage.getItem('dnd5_current_character');
+    const available = characterRepository.listCharacters();
+    if (stored && available.some((entry) => entry.id === stored)) return stored;
+    return available[0]?.id ?? 'char_azazel_01';
+  });
   const [characters, setCharacters] = useState(() => characterRepository.listCharacters());
   const [showMigrationNotice, setShowMigrationNotice] = useState(() => localStorage.getItem('dnd5_migration_notice_dismissed') !== '1');
   
