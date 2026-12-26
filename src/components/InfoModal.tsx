@@ -239,7 +239,7 @@ export function InfoModal({ isOpen, onClose }: InfoModalProps) {
                   Développé et conçu avec passion pour offrir une alternative moderne, luxueuse et sécurisée aux fiches papier et PDF. 
                 </p>
                 
-                <p className="font-body text-encre-claire mb-6 italic">Création assistée par IA, sous la direction de l'auteur.</p>
+                <p className="font-body text-encre-claire mb-6 italic">Création assistée par IA, sous la direction de l'auteur. Graphismes générés par IA.</p>
                 <div className="bg-or/10 border border-or/20 rounded p-3 mb-6">
                   <p className="text-sm font-body font-medium text-encre text-center">
                     À l'exception des effets sonores (SFX), l'ensemble de la <strong className="text-pourpre-infernal">bibliothèque musicale des 108 pistes</strong> intégrée dans l'application est une composition originale de Geoffroy, réalisée pour amplifier vos émotions en JDR.
